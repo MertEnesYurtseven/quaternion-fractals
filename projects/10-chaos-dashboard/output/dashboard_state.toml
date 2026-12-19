@@ -1,0 +1,9 @@
+ylim = [-2.0, 2.0]
+c = [-0.8, 0.156, 0.0, 0.0]
+grid_size = 256
+max_iter = 100
+xlim = [-2.0, 2.0]
+capture_dir = "/home/mert/Desktop/quaternion-fractals/projects/10-chaos-dashboard/src/../output"
+slice_plane = "xy"
+history_length = 100
+use_gpu = true

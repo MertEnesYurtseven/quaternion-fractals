@@ -1,0 +1,12 @@
+# Julia coverage & profiling artifacts
+*.jl.cov
+*.jl.*.cov
+*.jl.mem
+
+# Editor / OS artifacts
+.DS_Store
+Thumbs.db
+*~
+*.swp
+.vscode/
+.idea/

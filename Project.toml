@@ -1,0 +1,12 @@
+[deps]
+CUDA = "052768ef-5323-5732-b1bb-66c8b64840ba"
+ChaosTools = "608a59af-f2a3-5ad4-90b4-758bdf3122a7"
+DynamicalSystems = "61744808-ddfa-5f27-97ff-6e42cc95d634"
+ForwardDiff = "f6369f11-7733-5829-9624-2563aa707210"
+FractalDimensions = "4665ce21-e117-4649-aed8-08bbe5ccbead"
+GLMakie = "e9467ef8-e4e7-5192-8a1a-b1aee30e663a"
+KernelAbstractions = "63c18a36-062a-441e-b654-da1e3ab1ce7c"
+Octonions = "d00ba074-1e29-4f5e-9fd4-d67071d6a14d"
+Quaternionic = "0756cd96-85bf-4b6f-a009-b5012ea7a443"
+StaticArrays = "90137ffa-7385-5640-81b9-e52037218182"
+Symbolics = "0c5d862f-8b57-4792-8d23-62f2024744c7"
